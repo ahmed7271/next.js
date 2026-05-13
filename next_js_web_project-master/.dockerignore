@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.vscode
+.env
+*.log
+npm-debug.log
+out
+build
+dist
+coverage
+.env*.local
+.DS_Store
